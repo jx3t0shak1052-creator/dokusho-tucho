@@ -1,0 +1,12 @@
+{
+  "name": "読書通帳",
+  "short_name": "読書通帳",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fbeef2",
+  "theme_color": "#f5c6d4",
+  "icons": [
+    {"src": "icon.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}
+  ]
+}
